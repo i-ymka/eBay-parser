@@ -65,3 +65,5 @@ Plain HTTP, no headless browser — light enough to leave running on a laptop.
 ## Stack
 
 Python · curl_cffi · BeautifulSoup · lxml
+
+Made by [ymka](https://iymka.com).
