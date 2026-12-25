@@ -66,4 +66,4 @@ Plain HTTP, no headless browser — light enough to leave running on a laptop.
 
 Python · curl_cffi · BeautifulSoup · lxml
 
-Made by [ymka](https://iymka.com).
+Made by [ymka](https://iymka.com/). It started as [a job for a buyer who needed the listing the second it went up](https://iymka.com/scraping/ebay-listing-monitor/). If you need prices or listings from some other website, [that's this page](https://iymka.com/scraping/).
